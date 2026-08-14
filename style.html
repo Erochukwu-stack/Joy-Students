@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration — School Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href=".css">
+</head>
+
+<body>
+    <main class="page">
+        <div class="ledger">
+            <div class="ledger__spine" aria-hidden="true"></div>
+
+            <div class="ledger__sheet">
+
+                <header class="ledger__header">
+                    <div class="ledger__heading">
+                        <p class="eyebrow">Admissions &middot; 2026/2027 Session</p>
+                        <h1>Student Registration</h1>
+                        <p class="subtitle">Complete every section below. Fields marked required must be filled before submission.</p>
+                    </div>
+                    <div class="seal" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" width="46" height="46">
+                            <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                            <circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width="0.8"/>
+                            <path d="M32 16 L38 28 L52 30 L42 39 L45 53 L32 46 L19 53 L22 39 L12 30 L26 28 Z" fill="currentColor" opacity="0.9"/>
+                        </svg>
+                    </div>
+                </header>
+
+                <form novalidate>
+
+                    <!-- 01 — Personal details -->
+                    <section class="section">
+                        <div class="section__label">
+                            <span class="section__num">01</span>
+                            <h2>Personal details</h2>
+                        </div>
+
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="first-name">First name</label>
+                                <input type="text" id="first-name" name="first-name" required placeholder="e.g. Amara">
+                            </div>
+                            <div class="field">
+                                <label for="last-name">Last name</label>
+                                <input type="text" id="last-name" name="last-name" required placeholder="e.g. Okafor">
+                            </div>
+                        </div>
+
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="dob">Date of birth</label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+                            <div class="field">
+                                <span class="fieldset-label">Gender</span>
+                                <div class="radio-group" role="radiogroup" aria-label="Gender">
+                                    <label class="radio">
+                                        <input type="radio" name="gender" value="male" required>
+                                        <span>Male</span>
+                                    </label>
+                                    <label class="radio">
+                                        <input type="radio" name="gender" value="female" required>
+                                        <span>Female</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="passport">Passport photograph</label>
+                            <input type="file" id="passport" name="passport" accept="image/*" required>
+                            <p class="hint">JPG or PNG, plain background, under 2MB.</p>
+                        </div>
+                    </section>
+
+                    <!-- 02 — Contact -->
+                    <section class="section">
+                        <div class="section__label">
+                            <span class="section__num">02</span>
+                            <h2>Contact information</h2>
+                        </div>
+
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="email">Email address</label>
+                                <input type="email" id="email" name="email" required placeholder="you@example.com">
+                            </div>
+                            <div class="field">
+                                <label for="phonenumber">Phone number</label>
+                                <input type="tel" id="phonenumber" name="phonenumber" required placeholder="080X XXX XXXX">
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="address">Residential address</label>
+                            <input type="text" id="address" name="address" required placeholder="Street, city">
+                        </div>
+
+                        <div class="field">
+                            <label for="state">State of origin</label>
+                            <select id="state" name="state" required>
+                                <option value="" disabled selected>Select state</option>
+                                <option value="abia">Abia (Umuahia)</option>
+                                <option value="adamawa">Adamawa (Yola)</option>
+                                <option value="akwa-ibom">Akwa Ibom (Uyo)</option>
+                                <option value="anambra">Anambra (Awka)</option>
+                                <option value="bauchi">Bauchi (Bauchi)</option>
+                                <option value="bayelsa">Bayelsa (Yenagoa)</option>
+                                <option value="benue">Benue (Makurdi)</option>
+                                <option value="borno">Borno (Maiduguri)</option>
+                                <option value="cross-river">Cross River (Calabar)</option>
+                                <option value="delta">Delta (Asaba)</option>
+                                <option value="ebonyi">Ebonyi (Abakaliki)</option>
+                                <option value="edo">Edo (Benin City)</option>
+                                <option value="ekiti">Ekiti (Ado-Ekiti)</option>
+                                <option value="enugu">Enugu (Enugu)</option>
+                                <option value="gombe">Gombe (Gombe)</option>
+                                <option value="imo">Imo (Owerri)</option>
+                                <option value="jigawa">Jigawa (Dutse)</option>
+                                <option value="kaduna">Kaduna (Kaduna)</option>
+                                <option value="kano">Kano (Kano)</option>
+                                <option value="katsina">Katsina (Katsina)</option>
+                                <option value="kebbi">Kebbi (Birnin Kebbi)</option>
+                                <option value="kogi">Kogi (Lokoja)</option>
+                                <option value="kwara">Kwara (Ilorin)</option>
+                                <option value="lagos">Lagos (Ikeja)</option>
+                                <option value="nasarawa">Nasarawa (Lafia)</option>
+                                <option value="niger">Niger (Minna)</option>
+                                <option value="ogun">Ogun (Abeokuta)</option>
+                                <option value="ondo">Ondo (Akure)</option>
+                                <option value="osun">Osun (Oshogbo)</option>
+                                <option value="oyo">Oyo (Ibadan)</option>
+                                <option value="plateau">Plateau (Jos)</option>
+                                <option value="rivers">Rivers (Port Harcourt)</option>
+                                <option value="sokoto">Sokoto (Sokoto)</option>
+                                <option value="taraba">Taraba (Jalingo)</option>
+                                <option value="yobe">Yobe (Damaturu)</option>
+                                <option value="zamfara">Zamfara (Gusau)</option>
+                                <option value="fct">FCT Abuja</option>
+                            </select>
+                        </div>
+                    </section>
+
+                    <!-- 03 — Academic -->
+                    <section class="section">
+                        <div class="section__label">
+                            <span class="section__num">03</span>
+                            <h2>Academic record</h2>
+                        </div>
+
+                        <div class="field">
+                            <label for="olevel">O&#8209;Level examination body</label>
+                            <select id="olevel" name="olevel" required>
+                                <option value="" disabled selected>Select examination body</option>
+                                <option value="WAEC">WAEC</option>
+                                <option value="NECO">NECO</option>
+                                <option value="GCE">GCE</option>
+                            </select>
+                        </div>
+                    </section>
+
+                    <!-- 04 — Account -->
+                    <section class="section">
+                        <div class="section__label">
+                            <span class="section__num">04</span>
+                            <h2>Account security</h2>
+                        </div>
+
+                        <div class="field">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" required placeholder="At least 8 characters">
+                        </div>
+                    </section>
+
+                    <footer class="ledger__footer">
+                        <label class="checkbox">
+                            <input type="checkbox" id="remember-me" name="remember-me">
+                            <span>Remember me</span>
+                        </label>
+
+                        <button type="submit" id="signup-btn" class="btn-primary">Sign up</button>
+
+                        <p class="footer-note">Already registered? <a href="login.html">Log in</a></p>
+                    </footer>
+
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
